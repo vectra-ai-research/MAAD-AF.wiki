@@ -1,4 +1,4 @@
-This page tracks research, blogs and references to MAAD-AF to provide easy access to related information
+This page tracks research, blogs and references to MAAD-AF for easy access to related information
 
 ***
 
